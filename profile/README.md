@@ -1,12 +1,13 @@
-> [!IMPORTANT]
-> Hello everyone! This is Viktor who runs the php-stubs organization. I am planning to stop contributing to the WordPress ecosystem because it is extremely difficult and I do not earn (min) €100/month.
+# PHP Stubs
 
-Please support my work to avoid abandoning these packages.
+PHP Stubs provides PHP declarations for static analysis and IDE autocompletion.
 
-[![Sponsor](https://github.com/szepeviktor/.github/raw/master/.github/assets/github-like-sponsor-button.svg)](https://github.com/sponsors/php-stubs)
+## Need help?
 
-Thank you!
+I'm Viktor, the maintainer of the PHP Stubs organization. I build and maintain
+reliable web applications, with a focus on PHP, WordPress, and software quality.
 
-# PHP stubs organization
+If these packages help your team, feel free to reach out for consulting,
+development work, or sponsorship.
 
-PHP Stubs helps you in static analysis and IDE autocompletion.
+[Contact me](https://github.com/szepeviktor) · [Sponsor PHP Stubs](https://github.com/sponsors/php-stubs)
